@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Showcase</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="heading">Local Store Products</h2>
+<p class="sub">
+    Simple product listing with sorting and filtering
+</p>
+
+<div class="controls">
+    <select id="category">
+    <option value="all">All Categories</option>
+    <option value="Clothing">Clothing</option>
+    <option value="Household">Household</option>
+    <option value="Lifestyle">Lifestyle</option>
+    <option value="Beauty & Wellness">Beauty & Wellness</option>
+    <option value="Snacks & Drinks">Snacks & Drinks</option>
+    <option value="Fresh Items">Fresh Items</option>
+</select>
+
+
+    <select id="sort">
+        <option value="">Sort Products</option>
+        <option value="plh">Price: Low → High</option>
+        <option value="phl">Price: High → Low</option>
+        <option value="na">Name: A → Z</option>
+        <option value="nd">Name: Z → A</option>
+        <option value="rlh">Rating: Low → High</option>
+        <option value="rhl">Rating: High → Low</option>
+    </select>
+</div>
+
+<div id="productBox"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
